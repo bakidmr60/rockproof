@@ -19,10 +19,11 @@
 <p>Rockproof identifies rocks and minerals from photos. We do not require an account, we do not use advertising or tracking, and your collection stays on your device.</p>
 
 <h2>Photos you choose to identify</h2>
-<p>When you tap <em>Identify</em>, the photo you selected (or up to three photos of the same specimen; each resized, with location and other metadata removed) is sent over an encrypted connection to our server, which forwards it to <strong>OpenRouter, Inc.</strong> and the AI model provider it routes the request to (currently Meta or Google) to generate the identification. We ask for your permission in the app before the first photo is sent.</p>
+<p>When you tap <em>Identify</em>, the photo you selected (or up to three photos of the same specimen; each resized, with location and other metadata removed) is sent over an encrypted connection to our server, which forwards it to <strong>OpenRouter, Inc.</strong> and the AI model provider it routes the request to (currently Google, using a Gemini model) to generate the identification. We ask for your permission in the app before the first photo is sent.</p>
 <ul>
   <li>Our server does not store or log your photos or the results.</li>
-  <li>OpenRouter and the model provider process the photo under their own terms and privacy policies. Depending on the model tier, they may retain requests for a limited time and, for free tiers, may use them to improve their services. Do not submit photos containing people or personal information.</li>
+  <li>OpenRouter and the model provider process the photo under their own terms and privacy policies. We configure every request so that OpenRouter only routes it to providers that do not collect user data or use it to train models.</li>
+  <li>Providers may keep a request for a limited time for safety and abuse monitoring. For example, Google may retain requests flagged by its safety systems for up to 90 days and does not use them for training. Do not submit photos containing people or personal information.</li>
 </ul>
 
 <h2>Information processed by our server</h2>
